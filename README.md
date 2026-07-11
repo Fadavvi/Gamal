@@ -103,5 +103,8 @@ outputfile:
 
 - [ ] DNS exfiltration capability
 - [ ] ICMP exfiltration capability
+- [ ] SMB / SMTP / Cloud Storage
+- [ ] Steganography (Image LSB, audio phase encoding, protocol header obfuscation)
 - [X] Improving the logging format
 - [ ] Adding more tools to the helper script
+- [ ] Detection evasion (Traffic shaping, TLS fingerprint spoofing, LotL, decoy traffic )
