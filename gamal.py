@@ -33,7 +33,7 @@ def send_js(path):
     LogFile.close()
     return send_from_directory('f', path)
 #------------------------------------------
-@app.route("/e/upload", methods=["POST"])
+@app.route("/e/upload/", methods=["POST"])
 def upload_file():
     if "file" not in request.files:
         return jsonify({"error": "No file part in request"}), 400
@@ -60,7 +60,7 @@ def upload_file():
         LogFile.write("Post Args: {} \n".format(json.dumps(request.form.to_dict())))
     except:
         pass   
-    try:
+     if 'host' in request.args or 'user' in request.args:
         HostName = secure_filename(request.args.get('host',''))
         User = secure_filename(request.args.get('user',''))
         FileName = secure_filename(file.filename)
@@ -68,8 +68,6 @@ def upload_file():
         os.makedirs(name= UploadPath+ '/'+ HostName, exist_ok=True)
         FilePath = os.path.join(UploadPath, HostName + '/' + UniqueName)
         LogFile.write("File: {} will save in {} \n".format(FileName,FilePath))
-    except:
-        pass
 
     if not os.path.abspath(FilePath).startswith(os.path.abspath(UploadPath) + os.sep):
         return jsonify({"error": "Go Hack Yourself!"}), 400
