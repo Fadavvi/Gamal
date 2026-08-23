@@ -1,0 +1,33 @@
+# Gamal Configuration
+# Channels are loaded based on enabled flags below.
+# Each channel also has start/stop functions in channels/<name>.py
+
+# Maximum upload file size in bytes (default 50MB). Set to 0 for unlimited.
+max_upload_size: 52428800
+
+channels:
+  dns:      {enabled: false, port: 53}
+  icmp:     {enabled: false}
+  smtp:     {enabled: false, port: 25}
+  smb:      {enabled: false, share_name: EXFIL}
+  cloud:
+    enabled: false
+    backends: [gcs, github]
+    creds:
+      gcs:   {bucket_name: "my-bucket", credentials_path: ""}
+      s3:     {bucket_name: "my-bucket", aws_key: "", aws_secret: "", credentials_file: ""}
+      github: {repo_token: "", repo_name: ""}
+  timing:   {enabled: false}
+
+# Cloud relay: one provider for the /e/relay endpoint
+cloud_relay:
+  enabled: false
+  backend: ""         # s3 | gcs | github (exactly one when enabled)
+  url_secret: ""          # empty = auto-generated at startup
+  creds:
+    gcs:   {bucket_name: "", credentials_path: ""}
+    s3:     {bucket_name: "", aws_key: "", aws_secret: "", credentials_file: ""}
+    github: {repo_token: "", repo_name: ""}
+
+storage:
+  upload_dir: "received"

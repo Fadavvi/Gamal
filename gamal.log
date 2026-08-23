@@ -1,0 +1,156 @@
+---------------------------------
+Time: 2026-08-22 21:16:57.078625 
+URL: https://localhost:1337/e/upload 
+Requester: 127.0.0.1 
+Method: POST 
+Path: /e/upload/ 
+Headers: {'host': 'localhost:1337', 'user-agent': 'curl/8.21.0', 'accept': '*/*', 'transfer-encoding': 'chunked', 'content-type': 'multipart/form-data; boundary=------------------------vrZFIRgKlybZZsLWPgxEuJ', 'expect': '100-continue'}
+
+---------------------------------
+Time: 2026-08-22 21:26:03.244354 
+URL: http://testserver/f/ 
+Requester: testclient 
+Method: GET 
+Path: /f/ 
+Headers: {'host': 'testserver', 'accept': '*/*', 'accept-encoding': 'gzip, deflate, br', 'connection': 'keep-alive', 'user-agent': 'testclient'}
+
+---------------------------------
+Time: 2026-08-22 21:26:03.246659 
+URL: http://testserver/f/test.txt 
+Requester: testclient 
+Method: GET 
+Path: /f/test.txt 
+Headers: {'host': 'testserver', 'accept': '*/*', 'accept-encoding': 'gzip, deflate, br', 'connection': 'keep-alive', 'user-agent': 'testclient'}
+
+---------------------------------
+Time: 2026-08-22 21:26:03.249708 
+URL: http://testserver/f/ 
+Requester: testclient 
+Method: GET 
+Path: /f/ 
+Headers: {'host': 'testserver', 'accept': '*/*', 'accept-encoding': 'gzip, deflate, br', 'connection': 'keep-alive', 'user-agent': 'testclient'}
+
+---------------------------------
+Time: 2026-08-22 21:26:26.382186 
+URL: http://testserver/f/ 
+Requester: testclient 
+Method: GET 
+Path: /f/ 
+Headers: {'host': 'testserver', 'accept': '*/*', 'accept-encoding': 'gzip, deflate, br', 'connection': 'keep-alive', 'user-agent': 'testclient'}
+
+---------------------------------
+Time: 2026-08-22 21:36:41.804733 
+URL: http://testserver/ 
+Requester: unknown 
+Method: GET 
+
+---------------------------------
+Time: 2026-08-22 21:41:47.775288 
+URL: https://localhost:1337/test 
+Requester: 127.0.0.1 
+Method: GET 
+Path: test 
+Headers: {'host': 'localhost:1337', 'user-agent': 'curl/8.21.0', 'accept': '*/*'}
+
+---------------------------------
+Time: 2026-08-22 21:42:14.026173 
+URL: https://localhost:1337/ 
+Requester: 127.0.0.1 
+Method: GET 
+Headers: {'host': 'localhost:1337', 'user-agent': 'curl/8.21.0', 'accept': '*/*'}
+
+---------------------------------
+Time: 2026-08-22 21:42:14.032821 
+URL: https://localhost:1337/ 
+Requester: 127.0.0.1 
+Method: POST 
+Headers: {'host': 'localhost:1337', 'user-agent': 'curl/8.21.0', 'accept': '*/*'}
+
+---------------------------------
+Time: 2026-08-22 21:42:14.049822 
+URL: https://localhost:1337/anything 
+Requester: 127.0.0.1 
+Method: GET 
+Path: anything 
+Headers: {'host': 'localhost:1337', 'user-agent': 'curl/8.21.0', 'accept': '*/*'}
+
+---------------------------------
+Time: 2026-08-22 21:44:48.068113 
+URL: https://127.0.0.1:1337/ 
+Requester: 127.0.0.1 
+Method: GET 
+Headers: {'host': '127.0.0.1:1337', 'user-agent': 'Mozilla/5.0 (X11; Linux x86_64; rv:153.0) Gecko/20100101 Firefox/153.0', 'accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8', 'accept-language': 'en-US,en;q=0.9', 'accept-encoding': 'gzip, deflate, br, zstd', 'connection': 'keep-alive', 'cookie': 'token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjA5NjE0MDk2LTY4MGUtNDA5Yi1hOGJiLWZhZTNmNzI1ODhiYSIsImV4cCI6MTc4ODIxMTk1NSwianRpIjoiYzEzYmZjZDctNzM3Ny00MzdkLTgxZTktODY3MmRkMzc5YWY5IiwiaWF0IjoxNzg1NzkyNzU1fQ.geYEsyOOU7n87GOakO8Q4lLMKmytoHnqX79PWbsk30g', 'upgrade-insecure-requests': '1', 'sec-fetch-dest': 'document', 'sec-fetch-mode': 'navigate', 'sec-fetch-site': 'none', 'sec-fetch-user': '?1', 'priority': 'u=0, i'}
+
+---------------------------------
+Time: 2026-08-22 21:44:48.096967 
+URL: https://127.0.0.1:1337/favicon.ico 
+Requester: 127.0.0.1 
+Method: GET 
+Path: favicon.ico 
+Headers: {'host': '127.0.0.1:1337', 'user-agent': 'Mozilla/5.0 (X11; Linux x86_64; rv:153.0) Gecko/20100101 Firefox/153.0', 'accept': 'image/avif,image/webp,image/png,image/svg+xml,image/*;q=0.8,*/*;q=0.5', 'accept-language': 'en-US,en;q=0.9', 'accept-encoding': 'gzip, deflate, br, zstd', 'connection': 'keep-alive', 'referer': 'https://127.0.0.1:1337/', 'cookie': 'token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjA5NjE0MDk2LTY4MGUtNDA5Yi1hOGJiLWZhZTNmNzI1ODhiYSIsImV4cCI6MTc4ODIxMTk1NSwianRpIjoiYzEzYmZjZDctNzM3Ny00MzdkLTgxZTktODY3MmRkMzc5YWY5IiwiaWF0IjoxNzg1NzkyNzU1fQ.geYEsyOOU7n87GOakO8Q4lLMKmytoHnqX79PWbsk30g', 'sec-fetch-dest': 'image', 'sec-fetch-mode': 'no-cors', 'sec-fetch-site': 'same-origin', 'priority': 'u=6'}
+
+---------------------------------
+Time: 2026-08-22 21:45:14.206471 
+URL: https://127.0.0.1:1337/f/xxe2.svg 
+Requester: 127.0.0.1 
+Method: GET 
+Path: /f/xxe2.svg 
+Headers: {'host': '127.0.0.1:1337', 'user-agent': 'Mozilla/5.0 (X11; Linux x86_64; rv:153.0) Gecko/20100101 Firefox/153.0', 'accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8', 'accept-language': 'en-US,en;q=0.9', 'accept-encoding': 'gzip, deflate, br, zstd', 'connection': 'keep-alive', 'cookie': 'token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjA5NjE0MDk2LTY4MGUtNDA5Yi1hOGJiLWZhZTNmNzI1ODhiYSIsImV4cCI6MTc4ODIxMTk1NSwianRpIjoiYzEzYmZjZDctNzM3Ny00MzdkLTgxZTktODY3MmRkMzc5YWY5IiwiaWF0IjoxNzg1NzkyNzU1fQ.geYEsyOOU7n87GOakO8Q4lLMKmytoHnqX79PWbsk30g', 'upgrade-insecure-requests': '1', 'sec-fetch-dest': 'document', 'sec-fetch-mode': 'navigate', 'sec-fetch-site': 'none', 'sec-fetch-user': '?1', 'priority': 'u=0, i'}
+
+---------------------------------
+Time: 2026-08-22 21:45:24.724884 
+URL: https://127.0.0.1:1337/f/xss.js 
+Requester: 127.0.0.1 
+Method: GET 
+Path: /f/xss.js 
+Headers: {'host': '127.0.0.1:1337', 'user-agent': 'Mozilla/5.0 (X11; Linux x86_64; rv:153.0) Gecko/20100101 Firefox/153.0', 'accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8', 'accept-language': 'en-US,en;q=0.9', 'accept-encoding': 'gzip, deflate, br, zstd', 'connection': 'keep-alive', 'cookie': 'token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjA5NjE0MDk2LTY4MGUtNDA5Yi1hOGJiLWZhZTNmNzI1ODhiYSIsImV4cCI6MTc4ODIxMTk1NSwianRpIjoiYzEzYmZjZDctNzM3Ny00MzdkLTgxZTktODY3MmRkMzc5YWY5IiwiaWF0IjoxNzg1NzkyNzU1fQ.geYEsyOOU7n87GOakO8Q4lLMKmytoHnqX79PWbsk30g', 'upgrade-insecure-requests': '1', 'sec-fetch-dest': 'document', 'sec-fetch-mode': 'navigate', 'sec-fetch-site': 'none', 'sec-fetch-user': '?1', 'priority': 'u=0, i'}
+
+---------------------------------
+Time: 2026-08-22 21:45:37.258213 
+URL: https://127.0.0.1:1337/f/cors.html 
+Requester: 127.0.0.1 
+Method: GET 
+Path: /f/cors.html 
+Headers: {'host': '127.0.0.1:1337', 'user-agent': 'Mozilla/5.0 (X11; Linux x86_64; rv:153.0) Gecko/20100101 Firefox/153.0', 'accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8', 'accept-language': 'en-US,en;q=0.9', 'accept-encoding': 'gzip, deflate, br, zstd', 'connection': 'keep-alive', 'cookie': 'token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjA5NjE0MDk2LTY4MGUtNDA5Yi1hOGJiLWZhZTNmNzI1ODhiYSIsImV4cCI6MTc4ODIxMTk1NSwianRpIjoiYzEzYmZjZDctNzM3Ny00MzdkLTgxZTktODY3MmRkMzc5YWY5IiwiaWF0IjoxNzg1NzkyNzU1fQ.geYEsyOOU7n87GOakO8Q4lLMKmytoHnqX79PWbsk30g', 'upgrade-insecure-requests': '1', 'sec-fetch-dest': 'document', 'sec-fetch-mode': 'navigate', 'sec-fetch-site': 'none', 'sec-fetch-user': '?1', 'priority': 'u=0, i'}
+
+---------------------------------
+Time: 2026-08-22 21:45:37.278392 
+URL: https://127.0.0.1:1337/favicon.ico 
+Requester: 127.0.0.1 
+Method: GET 
+Path: favicon.ico 
+Headers: {'host': '127.0.0.1:1337', 'user-agent': 'Mozilla/5.0 (X11; Linux x86_64; rv:153.0) Gecko/20100101 Firefox/153.0', 'accept': 'image/avif,image/webp,image/png,image/svg+xml,image/*;q=0.8,*/*;q=0.5', 'accept-language': 'en-US,en;q=0.9', 'accept-encoding': 'gzip, deflate, br, zstd', 'sec-fetch-storage-access': 'none', 'connection': 'keep-alive', 'referer': 'https://127.0.0.1:1337/f/cors.html', 'sec-fetch-dest': 'image', 'sec-fetch-mode': 'no-cors', 'sec-fetch-site': 'cross-site', 'priority': 'u=6'}
+
+---------------------------------
+Time: 2026-08-22 21:45:43.960681 
+URL: https://127.0.0.1:1337/f/CORS.html 
+Requester: 127.0.0.1 
+Method: GET 
+Path: /f/CORS.html 
+Headers: {'host': '127.0.0.1:1337', 'user-agent': 'Mozilla/5.0 (X11; Linux x86_64; rv:153.0) Gecko/20100101 Firefox/153.0', 'accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8', 'accept-language': 'en-US,en;q=0.9', 'accept-encoding': 'gzip, deflate, br, zstd', 'connection': 'keep-alive', 'cookie': 'token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjA5NjE0MDk2LTY4MGUtNDA5Yi1hOGJiLWZhZTNmNzI1ODhiYSIsImV4cCI6MTc4ODIxMTk1NSwianRpIjoiYzEzYmZjZDctNzM3Ny00MzdkLTgxZTktODY3MmRkMzc5YWY5IiwiaWF0IjoxNzg1NzkyNzU1fQ.geYEsyOOU7n87GOakO8Q4lLMKmytoHnqX79PWbsk30g', 'upgrade-insecure-requests': '1', 'sec-fetch-dest': 'document', 'sec-fetch-mode': 'navigate', 'sec-fetch-site': 'none', 'sec-fetch-user': '?1', 'priority': 'u=0, i'}
+
+---------------------------------
+Time: 2026-08-22 21:46:00.337511 
+URL: https://127.0.0.1:1337/f/CORS.html 
+Requester: 127.0.0.1 
+Method: GET 
+Path: /f/CORS.html 
+Headers: {'host': '127.0.0.1:1337', 'user-agent': 'Mozilla/5.0 (X11; Linux x86_64; rv:153.0) Gecko/20100101 Firefox/153.0', 'accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8', 'accept-language': 'en-US,en;q=0.9', 'accept-encoding': 'gzip, deflate, br, zstd', 'connection': 'keep-alive', 'cookie': 'token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjA5NjE0MDk2LTY4MGUtNDA5Yi1hOGJiLWZhZTNmNzI1ODhiYSIsImV4cCI6MTc4ODIxMTk1NSwianRpIjoiYzEzYmZjZDctNzM3Ny00MzdkLTgxZTktODY3MmRkMzc5YWY5IiwiaWF0IjoxNzg1NzkyNzU1fQ.geYEsyOOU7n87GOakO8Q4lLMKmytoHnqX79PWbsk30g', 'upgrade-insecure-requests': '1', 'sec-fetch-dest': 'document', 'sec-fetch-mode': 'navigate', 'sec-fetch-site': 'none', 'sec-fetch-user': '?1', 'priority': 'u=0, i'}
+
+---------------------------------
+Time: 2026-08-22 21:50:02.124064 
+URL: https://127.0.0.1:1337/e/upload 
+Requester: 127.0.0.1 
+Method: POST 
+Path: /e/upload/ 
+Headers: {'host': '127.0.0.1:1337', 'user-agent': 'curl/8.21.0', 'accept': '*/*', 'content-length': '488', 'content-type': 'multipart/form-data; boundary=------------------------stAqVAPR607ZuI6VzCHGyA'}
+
+---------------------------------
+Time: 2026-08-22 21:51:03.186188 
+URL: https://127.0.0.1:1337/e/upload?host=pc&user=user 
+Requester: 127.0.0.1 
+Method: POST 
+Path: /e/upload/ 
+Headers: {'host': '127.0.0.1:1337', 'user-agent': 'curl/8.21.0', 'accept': '*/*', 'content-length': '488', 'content-type': 'multipart/form-data; boundary=------------------------sESJfgsAoq4qoxBeoEDji2'}
+Get Args: {"host": "pc", "user": "user"} 
+

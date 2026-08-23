@@ -106,4 +106,21 @@ curl -s https://raw.githubusercontent.com/BlackArch/webshells/refs/heads/master/
 curl -s https://raw.githubusercontent.com/BlackArch/webshells/refs/heads/master/jsp/cmdjsp.jsp -o cmdjsp.jsp 
 curl -s https://raw.githubusercontent.com/BlackArch/webshells/refs/heads/master/php/pws.php -o cmdphp.php
 
-echo "Done! Now, Hack the planet. 8-)"
+echo "----------------------"
+cd ..
+####################################################
+echo "DNS Tunnel Tools:"
+wget -q https://github.com/jinfeiyang/dns2tcp/releases/download/v0.4/dns2cp-linux-x64.tar.gz 2>/dev/null || true
+
+echo "ICMP Tunnel Tools:"
+wget -q https://raw.githubusercontent.com/BadCarp/icmp-sh/main/icmpsh.py 2>/dev/null || true
+
+echo "Cloud Storage Tools:"
+wget -q https://dl.google.com/dl/cloudsdk/channels/rapid/install_google_cloud_sdk.sh -O /tmp/gcloud_install.sh 2>/dev/null || true
+curl -L https://rclone.org/install.sh | bash 2>/dev/null || true
+
+echo "SMB Tools:"
+pip3 install impacket 2>/dev/null || apt-get install -y impacket-scripts 2>/dev/null || true
+
+echo ""
+echo "----------------------"
